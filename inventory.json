@@ -1,7 +1,7 @@
 {
   "dealership": "Harmony Honda",
-  "generated_at": "2026-12-09T22:59:00",
-  "vehicle_count": 247,
+  "generated_at": "2026-12-09T23:15:08",
+  "vehicle_count": 257,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1961,6 +1961,51 @@
       "condition": "new"
     },
     {
+      "name": "New 2027 Honda Civic Hybrid Sport Touringin Kelowna",
+      "vin": "2HGFE4F98VH002219",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/6a02d88450ed.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Hybrid Sport Touringin Kelowna",
+      "vin": "2HGFE4F92VH002118",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/db78b63e320e.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Hybrid Sport Touringin Kelowna",
+      "vin": "2HGFE4F94VH002217",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/cd4f84bce779.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Hybrid Sportin Kelowna",
+      "vin": "2HGFE4F85VH002721",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/6be7a95800df.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Hybrid Sport Touringin Kelowna",
+      "vin": "2HGFE4F90VH002828",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/eac907a4ec32.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new"
+    },
+    {
       "name": "New 2027 Honda Civic Sedan LXin Kelowna",
       "vin": "2HGFE2F24VH100669",
       "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/7a6e52d43e61.html",
@@ -2054,6 +2099,42 @@
       "name": "New 2027 Honda Civic Sedan LXin Kelowna",
       "vin": "2HGFE2F25VH100888",
       "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/d0c9709fa3f6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Sedan Sport-Lin Kelowna",
+      "vin": "2HGFE2F92VH102417",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/eff1b64cc4c9.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Sedan Sport-Lin Kelowna",
+      "vin": "2HGFE2F9XVH102651",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/8ede7c0acb0a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Sedan Sport-Lin Kelowna",
+      "vin": "2HGFE2F98VH102602",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/f0229a69b669.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Civic Sedan Sport-Lin Kelowna",
+      "vin": "2HGFE2F96VH102730",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/418b31b639d5.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
@@ -2288,6 +2369,15 @@
       "name": "New 2027 Honda HR-V Sportin Kelowna",
       "vin": "3CZRZ2H55VM109660",
       "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/e163823aa4ec.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda HR-V Sportin Kelowna",
+      "vin": "3CZRZ2H59VM110228",
+      "url": "https://willyml1979-dotcom.github.io/harmony-honda-mirror/new/5c8b7e37ade9.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
